@@ -1,0 +1,46 @@
+# Cấu hình chứa mật khẩu — KHÔNG đưa lên
+wp-config.php
+.env
+*.env
+
+# WordPress core (người triển khai tự tải bản gốc)
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/index.php
+/xmlrpc.php
+/license.txt
+/readme.html
+
+# Cache, sao lưu, nhật ký, file tạm
+wp-content/cache/
+wp-content/litespeed/
+wp-content/lscache/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/backup*/
+wp-content/backups-dup-*/
+wp-content/ai1wm-backups/
+wp-content/updraft/
+wp-content/uploads/wc-logs/
+wp-content/uploads/woocommerce_uploads/
+wp-content/uploads/wpcf7_uploads/
+wp-content/uploads/cache/
+wp-content/debug.log
+wp-content/advanced-cache.php
+wp-content/object-cache.php
+*.log
+*.sql.gz
+*.zip
+*.wpress
+*.daf
+
+# Chỉ cho phép file database đã làm sạch
+*.sql
+!database/database.sql
+
+# Hệ điều hành / trình soạn thảo
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
